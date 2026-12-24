@@ -22,7 +22,7 @@ let lazy = {
 
 // This one found the food
 speedy.eat("apple");
-alert( speedy.stomach ); // apple
+console.log(speedy.stomach ); // apple
 
 // This one also has it, why? fix please.
-alert( lazy.stomach ); // apple
+console.log(lazy.stomach ); // apple
