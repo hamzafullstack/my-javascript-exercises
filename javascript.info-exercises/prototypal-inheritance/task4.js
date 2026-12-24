@@ -26,3 +26,13 @@ console.log(speedy.stomach ); // apple
 
 // This one also has it, why? fix please.
 console.log(lazy.stomach ); // apple
+
+/* 
+this is sound tricky but it's not
+both objects inherit eat prototype from hamster and eat method has a parameter food 
+speedy eat() because speedy inherit it from hamster and lazy also has the inherit so both get eat whoever found what...
+because all hamsters share the single stomach.. 
+
+note: its kinda tricky:-->> read javascript.info solution from here 
+https://javascript.info/prototype-inheritance#why-are-both-hamsters-full
+*/
