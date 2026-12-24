@@ -4,3 +4,5 @@ The task has two parts.
 
 Given the following objects: */
 
+
+// solution 
